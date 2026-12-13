@@ -1,0 +1,6 @@
+torch
+pyro-ppl
+scikit-learn
+numpy
+matplotlib
+ipykernel
